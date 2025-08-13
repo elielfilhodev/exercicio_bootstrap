@@ -1,0 +1,108 @@
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+/* Header e Navegação */
+.navbar {
+  background-color: #0a2e5c; /* Azul escuro corporativo */
+}
+
+#cabecalho .nav .nav-link.active {
+  background-color: #00d9a3; /* Verde vibrante */
+  color: #0a2e5c;
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-cardapio .nav-link.active:hover {
+  color: white;
+}
+
+.navbar-toggler {
+  background-color: #f0f8ff; /* Azul bem claro */
+}
+
+.navbar-brand.m-0.section-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+}
+
+/* Títulos e Cores Padrão */
+.section-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+.text-colored {
+  color: #00d9a3; /* Verde vibrante */
+}
+
+/* Seções */
+#sobre-o-banco,
+#planos {
+  background-color: #f0f8ff; /* Azul bem claro */
+}
+
+/* Carrossel */
+.carousel-item img {
+  height: 600px;
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+.carousel-caption {
+  top: 50%;
+  transform: translateY(-50%);
+  bottom: auto;
+}
+
+.carousel-caption h2 {
+  font-size: 3rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+}
+
+/* Abas de Planos */
+.nav-cardapio .nav-link.active,
+#fale-conosco button {
+  background-color: #00d9a3; /* Verde vibrante */
+  color: #0a2e5c;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+#fale-conosco button:hover {
+  background-color: #0a2e5c;
+  color: #00d9a3;
+}
+
+.nav-cardapio .nav-link:hover {
+  color: #0a2e5c;
+}
+
+.tab-content img,
+#servicos img {
+  border-radius: 8px;
+  object-fit: cover;
+  height: 200px;
+}
+
+/* Formulário e Links */
+.social-links li {
+  list-style: none;
+  display: inline;
+}
+
+.social-links a {
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.social-links a:hover {
+  opacity: 0.7;
+}
+
+.form-check-label a {
+  color: #0a2e5c;
+  text-decoration: none;
+}
